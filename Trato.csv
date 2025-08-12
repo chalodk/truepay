@@ -1,0 +1,20 @@
+Unnamed: 0,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9
+,Llenar solo los cuadros con este color de fondo y letra,,,,,,,400,Valor Bruto del Trato
+,,,Sueldo base vigente,529000,,,,440,Liquido al Trabajador por planta
+,,,COSTO EMPRESA,,,,,55155,Costo Empresa por dia con trabajador de 80 planta dia
+,,,,,,,,689.4375,Costo Empresa por planta
+,,,Sueldo Base ,17634,,,,0.72359375,Diferencia entre el Trato Bruto y el costo empresa
+,liquido,,Precio del Trato,400,,,1.-,"Valor de trato, es imponible, ofrecido al trabajador, luego de cumplir con el piso minimo",
+,,,Unidad del Trato,planta,,,2.-,Unidad de medida del trato,
+,,,Corte Mínimo ,44,planta,,3.-,Piso mínimo a cumplir,
+,,Rendimiento promedio: Es lo que el trabajador promedio debería lograr,,,,,,,
+,,,Sueldo Base,17634,,,4.-,"Estandar de trabajador normal, comun y corriente",
+,,80,Trato,14400,,,5.-,Sueldo base del trabajador,
+,,0.17,Semana Corrida,5445.780000000001,,,6.-,"Monto en Trato despues del piso, cuando produce 80 planta",
+,,0.25,Gratificacion ,4408.5,,,7.-,"Monto por semana corrida, cuando produce 80 planta",
+,,,subtotal  Imponible,41888.28,,,8.-,Monto a pagar por gratificacion incluyendo el Trato,
+,,0.1844,Leyes Sociales aprox,7724,,,9.-,Monto bruto alcanzado por el trabajador. Este monto es imponible,
+,,,Saldo liquido,34164,,,10.-,La cifra de 7724 es el descuento en imposiciones al trabajador,
+,,, - Colacion,1000,,,11.-,"Estos $ 34164 es el liquido del trabajador por día trabajado, si hace en promedio 80 planta",
+,,, - Movilizacion,0,,,12.-,Monto líquido por planta producido por el trabajador. ,
+,,, - Desgaste de herramientas,0,,,,,
