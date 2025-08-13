@@ -47,7 +47,7 @@ function App() {
     setError(null)
     
     try {
-      const response = await fetch('/api/calcular', {
+      const response = await fetch('/.netlify/functions/calcular', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -71,7 +71,7 @@ function App() {
 
   const cargarConfiguracionDefecto = async () => {
     try {
-      const response = await fetch('/api/configuracion-defecto')
+      const response = await fetch('/.netlify/functions/configuracion-defecto')
       const data = await response.json()
       
       if (data.success) {
